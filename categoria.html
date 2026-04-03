@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carta de pizzas – Pizzería Bella Sicilia</title>
+    <meta
+      name="description"
+      content="Explora todas las pizzas artesanas de Bella Sicilia. Clásicas, especiales y de temporada horneadas en horno de leña."
+    />
+    <link rel="stylesheet" href="./css/styles.scss" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido-principal"
+      >Saltar al contenido principal</a
+    >
+
+    <header class="site-header" role="banner">
+      <div class="site-header__inner">
+        <a
+          href="/"
+          class="site-header__logo"
+          aria-label="Pizzería Bella Sicilia – Inicio"
+          >🍕 Bella Sicilia</a
+        >
+        <nav class="nav-principal" aria-label="Navegación principal">
+          <ul>
+            <li><a href="/">Inicio</a></li>
+            <li>
+              <a href="/categoria.html" aria-current="page">Carta de pizzas</a>
+            </li>
+            <li><a href="/links.html">Fuentes y enlaces</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido-principal">
+      <nav class="breadcrumb" aria-label="Ruta de navegación">
+        <a href="/">Inicio</a>
+        <span aria-hidden="true">›</span>
+        <span aria-current="page">Carta de pizzas</span>
+      </nav>
+
+      <section class="seccion" aria-labelledby="titulo-listado-carta">
+        <h1 class="seccion__titulo" id="titulo-listado-carta">
+          Explorar carta
+        </h1>
+        <p class="seccion__intro">
+          Busca por nombre y revisa cada pizza en formato editorial.
+        </p>
+
+        <div class="carta-panel" role="search">
+          <label for="filtro-pizza" class="sr-only"
+            >Buscar pizza por nombre</label
+          >
+          <input
+            class="buscador__input"
+            type="search"
+            id="filtro-pizza"
+            name="filtro-pizza"
+            placeholder="Ejemplo: marinara, diavola, margherita..."
+            autocomplete="off"
+          />
+          <button
+            class="buscador__btn"
+            id="btn-limpiar"
+            type="button"
+            aria-label="Limpiar búsqueda"
+          >
+            Limpiar
+          </button>
+        </div>
+
+        <div class="carta-editorial" id="lista-pizzas" role="list">
+          <article class="tarjeta" role="listitem" data-nombre="margherita">
+            <img
+              class="tarjeta__imagen"
+              src="./images/margherita.jpg"
+              alt="Pizza Margherita con tomate, mozzarella y albahaca fresca"
+              width="520"
+              height="300"
+            />
+            <div class="tarjeta__cuerpo">
+              <h3 class="tarjeta__nombre">Margherita</h3>
+              <p class="tarjeta__desc">
+                Tomate San Marzano, mozzarella fior di latte, albahaca fresca y
+                un hilo de aceite de oliva virgen extra.
+              </p>
+              <div aria-label="Ingredientes principales">
+                <span class="badge">Tomate</span>
+                <span class="badge">Mozzarella</span>
+                <span class="badge">Albahaca</span>
+              </div>
+              <div class="carta-editorial__meta">
+                <p class="tarjeta__precio">10,50 €</p>
+                <a class="tarjeta__enlace" href="/det1.html">Ver detalle</a>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="tarjeta"
+            role="listitem"
+            data-nombre="quattro stagioni"
+          >
+            <img
+              class="tarjeta__imagen"
+              src="./images/quattro-stagioni.jpg"
+              alt="Pizza Quattro Stagioni dividida en cuatro secciones con distintos ingredientes"
+              width="520"
+              height="300"
+            />
+            <div class="tarjeta__cuerpo">
+              <h3 class="tarjeta__nombre">Quattro Stagioni</h3>
+              <p class="tarjeta__desc">
+                Cuatro estaciones en una pizza: alcachofas, jamón cocido,
+                aceitunas negras y champiñones frescos.
+              </p>
+              <div aria-label="Ingredientes principales">
+                <span class="badge">Alcachofa</span>
+                <span class="badge">Jamón cocido</span>
+                <span class="badge">Aceitunas</span>
+                <span class="badge">Champiñones</span>
+              </div>
+              <div class="carta-editorial__meta">
+                <p class="tarjeta__precio">13,50 €</p>
+                <a class="tarjeta__enlace" href="/det2.html">Ver detalle</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="tarjeta" role="listitem" data-nombre="diavola">
+            <img
+              class="tarjeta__imagen"
+              src="./images/diavola.jpg"
+              alt="Pizza Diavola con salami picante calabrese y guindilla roja"
+              width="520"
+              height="300"
+            />
+            <div class="tarjeta__cuerpo">
+              <h3 class="tarjeta__nombre">Diavola</h3>
+              <p class="tarjeta__desc">
+                Salami calabrese picante, guindilla fresca y un toque de aceite
+                de oliva al servir. Apta para los amantes del picante.
+              </p>
+              <div aria-label="Ingredientes principales">
+                <span class="badge">Salami</span>
+                <span class="badge">Guindilla</span>
+                <span class="badge">Mozzarella</span>
+              </div>
+              <div class="carta-editorial__meta">
+                <p class="tarjeta__precio">12,00 €</p>
+                <a class="tarjeta__enlace" href="/categoria.html">En carta</a>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="tarjeta"
+            role="listitem"
+            data-nombre="prosciutto e funghi"
+          >
+            <img
+              class="tarjeta__imagen"
+              src="./images/prosciutto.jpg"
+              alt="Pizza Prosciutto e Funghi con jamón serrano y champiñones laminados"
+              width="520"
+              height="300"
+            />
+            <div class="tarjeta__cuerpo">
+              <h3 class="tarjeta__nombre">Prosciutto e Funghi</h3>
+              <p class="tarjeta__desc">
+                Combinación clásica e infalible: jamón serrano laminado y
+                champiñones frescos sobre base de mozzarella.
+              </p>
+              <div aria-label="Ingredientes principales">
+                <span class="badge">Jamón serrano</span>
+                <span class="badge">Champiñones</span>
+                <span class="badge">Mozzarella</span>
+              </div>
+              <div class="carta-editorial__meta">
+                <p class="tarjeta__precio">12,50 €</p>
+                <a class="tarjeta__enlace" href="/categoria.html">En carta</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="tarjeta" role="listitem" data-nombre="capricciosa">
+            <img
+              class="tarjeta__imagen"
+              src="./images/capricciosa.jpg"
+              alt="Pizza Capricciosa con varios ingredientes sobre base de tomate"
+              width="520"
+              height="300"
+            />
+            <div class="tarjeta__cuerpo">
+              <h3 class="tarjeta__nombre">Capricciosa</h3>
+              <p class="tarjeta__desc">
+                Jamón cocido, aceitunas, alcachofas y huevo. Una pizza generosa
+                para los que no se quieren decidir por uno solo.
+              </p>
+              <div aria-label="Ingredientes principales">
+                <span class="badge">Jamón cocido</span>
+                <span class="badge">Aceitunas</span>
+                <span class="badge">Alcachofa</span>
+                <span class="badge">Huevo</span>
+              </div>
+              <div class="carta-editorial__meta">
+                <p class="tarjeta__precio">13,00 €</p>
+                <a class="tarjeta__enlace" href="/categoria.html">En carta</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="tarjeta" role="listitem" data-nombre="marinara">
+            <img
+              class="tarjeta__imagen"
+              src="./images/marinara.jpg"
+              alt="Pizza Marinara con tomate, ajo, orégano y aceite de oliva sin queso"
+              width="520"
+              height="300"
+            />
+            <div class="tarjeta__cuerpo">
+              <h3 class="tarjeta__nombre">Marinara</h3>
+              <p class="tarjeta__desc">
+                La pizza más antigua de Nápoles. Sin queso: solo tomate, ajo,
+                orégano y aceite de oliva. Vegana y sin lactosa.
+              </p>
+              <div aria-label="Ingredientes principales">
+                <span class="badge">Tomate</span>
+                <span class="badge">Ajo</span>
+                <span class="badge">Orégano</span>
+              </div>
+              <div class="carta-editorial__meta">
+                <p class="tarjeta__precio">9,00 €</p>
+                <a class="tarjeta__enlace" href="/categoria.html">En carta</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p
+          class="sin-resultados"
+          id="sin-resultados"
+          role="status"
+          aria-live="polite"
+        >
+          No se han encontrado pizzas con ese nombre.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <p>
+        &copy; 2026 Pizzería Bella Sicilia ·
+        <a href="/links.html">Fuentes y enlaces</a>
+      </p>
+    </footer>
+
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>

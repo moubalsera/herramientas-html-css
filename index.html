@@ -3,29 +3,213 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Pizzería Bella Sicilia</title>
+    <title>
+      Pizzería Bella Sicilia – Auténtica cocina italiana en el corazón de la
+      ciudad
+    </title>
+    <meta
+      name="description"
+      content="Bienvenido a Pizzería Bella Sicilia. Pizzas artesanas con ingredientes frescos de Italia horneadas en horno de leña."
+    />
     <link rel="stylesheet" href="./css/styles.scss" />
   </head>
   <body>
-    <header>
-      <h1>Pizzería Bella Sicilia</h1>
-      <nav>
-        <a href="/categoria.html">Carta de pizzas</a>
-        <a href="/links.html">Enlaces</a>
-      </nav>
+    <a class="skip-link" href="#contenido-principal"
+      >Saltar al contenido principal</a
+    >
+
+    <header class="site-header" role="banner">
+      <div class="site-header__inner">
+        <a
+          href="/"
+          class="site-header__logo"
+          aria-label="Pizzería Bella Sicilia – Inicio"
+          >🍕 Bella Sicilia</a
+        >
+        <nav class="nav-principal" aria-label="Navegación principal">
+          <ul>
+            <li><a href="/" aria-current="page">Inicio</a></li>
+            <li><a href="/categoria.html">Carta de pizzas</a></li>
+            <li><a href="/links.html">Fuentes y enlaces</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
 
-    <main>
-      <section>
-        <h2>Nuestras especialidades</h2>
-        <!-- Aquí irán tarjetas de pizzas -->
+    <main id="contenido-principal">
+      <section class="hero hero--inicio" aria-labelledby="hero-titulo">
+        <div class="hero__contenido">
+          <p class="hero__etiqueta">Pizzería napolitana artesanal desde 2009</p>
+          <h1 class="hero__title" id="hero-titulo">
+            Masa madre, horno de leña y producto italiano de verdad
+          </h1>
+          <p class="hero__subtitle">
+            En Bella Sicilia elaboramos cada pizza con fermentación lenta de 48
+            horas, tomate San Marzano y mozzarella fior di latte. Sin atajos.
+          </p>
+          <div class="hero__acciones">
+            <a class="hero__cta" href="/categoria.html">Ver carta completa</a>
+            <a class="hero__cta hero__cta--secundaria" href="/det1.html"
+              >Conocer la Margherita</a
+            >
+          </div>
+          <ul
+            class="inicio-datos"
+            aria-label="Datos destacados del restaurante"
+          >
+            <li><strong>48 h</strong> fermentación mínima</li>
+            <li><strong>480 °C</strong> en horno de leña</li>
+            <li><strong>6</strong> pizzas fijas en carta</li>
+          </ul>
+        </div>
+        <div class="hero__media">
+          <img
+            src="./images/quattro-stagioni.jpg"
+            alt="Pizza Quattro Stagioni recién horneada sobre mesa de madera"
+            width="760"
+            height="640"
+          />
+        </div>
+      </section>
+
+      <section class="seccion" aria-labelledby="titulo-destacadas">
+        <h2 class="seccion__titulo" id="titulo-destacadas">
+          Selección de la casa
+        </h2>
+        <p class="seccion__intro">
+          Tres pizzas de la casa para empezar por lo seguro: una recomendación
+          principal y dos opciones que suelen salir mucho.
+        </p>
+
+        <div class="inicio-seleccion" role="list">
+          <article class="inicio-seleccion__principal" role="listitem">
+            <img
+              src="./images/margherita.jpg"
+              alt="Pizza Margherita en primer plano con borde alveolado"
+              width="860"
+              height="520"
+            />
+            <div class="inicio-seleccion__overlay">
+              <p class="inicio-seleccion__tag">Recomendación del pizzaiolo</p>
+              <h3>Margherita Tradizione</h3>
+              <p>
+                La más pedida del local: tomate San Marzano DOP, mozzarella fior
+                di latte y albahaca fresca.
+              </p>
+              <div class="inicio-seleccion__acciones">
+                <span class="inicio-seleccion__precio">10,50 €</span>
+                <a class="tarjeta__enlace" href="/det1.html">Ver detalle</a>
+              </div>
+            </div>
+          </article>
+
+          <div class="inicio-seleccion__laterales">
+            <article class="inicio-seleccion__mini" role="listitem">
+              <img
+                src="./images/quattro-stagioni.jpg"
+                alt="Pizza Quattro Stagioni en tabla de madera"
+                width="520"
+                height="280"
+              />
+              <div>
+                <h3>Quattro Stagioni</h3>
+                <p>Cuatro ingredientes, cuatro estaciones, un solo bocado.</p>
+                <a href="/det2.html">Ir a la ficha completa</a>
+              </div>
+            </article>
+
+            <article class="inicio-seleccion__mini" role="listitem">
+              <img
+                src="./images/diavola.jpg"
+                alt="Pizza Diavola con salami picante y guindilla"
+                width="520"
+                height="280"
+              />
+              <div>
+                <h3>Diavola Piccante</h3>
+                <p>La opción intensa para amantes del salami calabrese.</p>
+                <a href="/categoria.html">Ver toda la carta</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="seccion inicio-bloque" aria-labelledby="titulo-proceso">
+        <h2 class="seccion__titulo" id="titulo-proceso">
+          Cómo trabajamos cada pizza
+        </h2>
+        <p class="seccion__intro">
+          Nuestro proceso empieza mucho antes del servicio: masa, producto y
+          horno se preparan con tiempos muy medidos.
+        </p>
+        <div class="mosaico-proceso">
+          <figure class="mosaico-proceso__item mosaico-proceso__item--grande">
+            <img
+              src="./images/masa-bola.jpg"
+              alt="Bolas de masa en fermentación listas para el servicio"
+              width="700"
+              height="500"
+            />
+            <figcaption>Masa madre con reposo de 48 horas</figcaption>
+          </figure>
+          <figure class="mosaico-proceso__item">
+            <img
+              src="./images/tomate-san-marzano.jpg"
+              alt="Tomates San Marzano preparados para la salsa"
+              width="500"
+              height="350"
+            />
+            <figcaption>Tomate San Marzano DOP</figcaption>
+          </figure>
+          <figure class="mosaico-proceso__item">
+            <img
+              src="./images/horno-llama.jpg"
+              alt="Llama viva dentro del horno de leña de la pizzería"
+              width="500"
+              height="350"
+            />
+            <figcaption>Horneado entre 60 y 90 segundos</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="seccion inicio-bloque" aria-labelledby="titulo-local">
+        <div class="inicio-local">
+          <div class="inicio-local__texto">
+            <h2 class="seccion__titulo" id="titulo-local">
+              Un local pensado para comer sin prisa
+            </h2>
+            <p>
+              El ritmo lo marca el horno y el equipo de sala. Servicio cercano,
+              carta corta y cocina abierta para que puedas ver cómo sale cada
+              pizza.
+            </p>
+            <p>
+              Si es tu primera vez, empieza por Margherita o Quattro Stagioni y
+              comparte una Diavola en el centro. Es nuestro recorrido más
+              pedido.
+            </p>
+            <a class="hero__cta" href="/categoria.html">Reservar y ver carta</a>
+          </div>
+          <img
+            class="inicio-local__img"
+            src="./images/horno.jpg"
+            alt="Vista de la cocina con horno de leña encendido en Bella Sicilia"
+            width="640"
+            height="460"
+          />
+        </div>
       </section>
     </main>
 
-    <footer>
-      <p>&copy; 2026 Pizzería Bella Sicilia</p>
+    <footer class="site-footer" role="contentinfo">
+      <p>
+        &copy; 2026 Pizzería Bella Sicilia ·
+        <a href="/links.html">Fuentes y enlaces</a>
+      </p>
     </footer>
 
-    <script src="./js/main.js"></script>
+    <script type="module" src="./js/main.js"></script>
   </body>
 </html>

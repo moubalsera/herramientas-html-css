@@ -1,13 +1,19 @@
 {
-  "name": "parcel-vanilla-starter",
+  "name": "pizzeria-bella-sicilia",
   "private": true,
-  "version": "0.0.0",
-  "source": "index.html",
-  "browserslist": "> 0.5%, last 2 versions, not dead",
+  "version": "1.0.0",
+  "source": [
+    "index.html",
+    "categoria.html",
+    "det1.html",
+    "det2.html",
+    "links.html"
+  ],
   "scripts": {
-    "start": "npm-run-all clean parcel:dev",
+    "start": "npm run dev",
+    "dev": "npm run parcel:dev",
     "build": "npm-run-all clean parcel:build",
-    "parcel:dev": "parcel",
+    "parcel:dev": "parcel --no-cache",
     "parcel:build": "parcel build",
     "clean": "rimraf dist .parcel-cache"
   },
@@ -19,5 +25,8 @@
     "postcss": "^8.5.8",
     "posthtml-include": "^2.0.1",
     "rimraf": "^6.1.3"
+  },
+  "dependencies": {
+    "gsap": "^3.14.2"
   }
 }

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Margherita – Pizzería Bella Sicilia</title>
+    <meta name="description" content="La pizza Margherita: historia, ingredientes y elaboración en Bella Sicilia." />
+    <link rel="stylesheet" href="./css/styles.scss" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+    <header class="site-header" role="banner">
+      <div class="site-header__inner">
+        <a href="/" class="site-header__logo" aria-label="Pizzería Bella Sicilia – Inicio">🍕 Bella Sicilia</a>
+        <nav class="nav-principal" aria-label="Navegación principal">
+          <ul>
+            <li><a href="/">Inicio</a></li>
+            <li><a href="/categoria.html">Carta de pizzas</a></li>
+            <li><a href="/links.html">Fuentes y enlaces</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="contenido-principal">
+      <nav class="breadcrumb" aria-label="Ruta de navegación">
+        <a href="/">Inicio</a>
+        <span aria-hidden="true">›</span>
+        <a href="/categoria.html">Carta de pizzas</a>
+        <span aria-hidden="true">›</span>
+        <span aria-current="page">Margherita</span>
+      </nav>
+      <article class="detalle">
+        <img class="detalle__hero-img" src="./images/margherita.jpg" alt="Pizza Margherita recién salida del horno con tomate San Marzano, mozzarella fior di latte y albahaca fresca" width="860" height="420" />
+        <h1 class="detalle__titulo">Margherita</h1>
+        <p class="detalle__subtitulo">La reina de Nápoles · Clásica italiana · Sin complicaciones</p>
+        <section aria-labelledby="historia-titulo">
+          <h2 id="historia-titulo" class="seccion__titulo" style="font-size:1.2rem;margin-bottom:.6rem;">Historia</h2>
+          <p class="detalle__texto">La pizza Margherita tiene una historia que se remonta a 1889, cuando el pizzaiolo napolitano Raffaele Esposito elaboró tres pizzas diferentes para el rey Umberto I y la reina Margarita de Saboya durante su visita a Nápoles. La favorita de la reina fue la que llevaba los colores de la bandera italiana: el rojo del tomate, el blanco de la mozzarella y el verde de la albahaca. Desde entonces lleva su nombre.</p>
+          <p class="detalle__texto">Aunque la anécdota tiene algo de leyenda popular, lo cierto es que la Margherita se convirtió en el referente de la pizza napolitana. En 2009 la pizza napolitana recibió la Especialidad Tradicional Garantizada (ETG) de la Unión Europea, protegiendo su receta y método de elaboración.</p>
+          <p class="detalle__texto">En Bella Sicilia preparamos la Margherita según los estándares de la Associazione Verace Pizza Napoletana (AVPN): masa de harina tipo 00, fermentación mínima de 48 horas, tomates San Marzano DOP, mozzarella fior di latte y un hilo de aceite de oliva virgen extra siciliano. Nada más, nada menos.</p>
+        </section>
+        <section aria-labelledby="ingredientes-titulo" class="detalle__ingredientes">
+          <h2 id="ingredientes-titulo">Ingredientes (pizza individual, Ø 32 cm)</h2>
+          <ul>
+            <li>Masa madre de harina tipo 00 (fermentación 48 h)</li>
+            <li>80 g de tomates pelados San Marzano DOP</li>
+            <li>125 g de mozzarella fior di latte</li>
+            <li>Albahaca fresca (añadida al sacar del horno)</li>
+            <li>Aceite de oliva virgen extra siciliano</li>
+            <li>Sal marina</li>
+          </ul>
+        </section>
+        <section aria-labelledby="elaboracion-titulo">
+          <h2 id="elaboracion-titulo" class="seccion__titulo" style="font-size:1.2rem;margin-bottom:.8rem;">Elaboración paso a paso</h2>
+          <figure class="detalle__galeria">
+            <img src="./images/masa-bola.jpg" alt="Bola de masa madre lista para estirar tras 48 horas de fermentación" width="280" height="180" />
+            <img src="./images/tomate-san-marzano.jpg" alt="Tomates San Marzano DOP enteros listos para triturar" width="280" height="180" />
+            <img src="./images/horno-llama.jpg" alt="Interior del horno de leña con llama viva a 480 grados" width="280" height="180" />
+          </figure>
+        </section>
+        <section aria-labelledby="video-titulo">
+          <h2 id="video-titulo" class="seccion__titulo" style="font-size:1.2rem;margin-bottom:.8rem;">La verdadera pizza napolitana en vídeo</h2>
+          <div class="detalle__video-wrapper">
+            <iframe
+              src="https://www.youtube.com/embed/1-SJGQ2HLp8"
+              title="Vídeo sobre la elaboración de la pizza napolitana tradicional"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </section>
+        <a class="btn-volver" href="/categoria.html">← Volver a la carta de pizzas</a>
+      </article>
+    </main>
+    <footer class="site-footer" role="contentinfo">
+      <p>&copy; 2026 Pizzería Bella Sicilia · <a href="/links.html">Fuentes y enlaces</a></p>
+    </footer>
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>

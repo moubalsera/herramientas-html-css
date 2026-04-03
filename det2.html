@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quattro Stagioni – Pizzería Bella Sicilia</title>
+    <meta
+      name="description"
+      content="La Quattro Stagioni es un clásico de la cocina italiana. Cuatro ingredientes en una pizza que representa las cuatro estaciones."
+    />
+    <link rel="stylesheet" href="./css/styles.scss" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido-principal"
+      >Saltar al contenido principal</a
+    >
+
+    <header class="site-header" role="banner">
+      <div class="site-header__inner">
+        <a
+          href="/"
+          class="site-header__logo"
+          aria-label="Pizzería Bella Sicilia – Inicio"
+          >🍕 Bella Sicilia</a
+        >
+        <nav class="nav-principal" aria-label="Navegación principal">
+          <ul>
+            <li><a href="/">Inicio</a></li>
+            <li><a href="/categoria.html">Carta de pizzas</a></li>
+            <li><a href="/links.html">Fuentes y enlaces</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido-principal">
+      <nav class="breadcrumb" aria-label="Ruta de navegación">
+        <a href="/">Inicio</a>
+        <span aria-hidden="true">›</span>
+        <a href="/categoria.html">Carta de pizzas</a>
+        <span aria-hidden="true">›</span>
+        <span aria-current="page">Quattro Stagioni</span>
+      </nav>
+
+      <article class="detalle">
+        <img
+          class="detalle__hero-img"
+          src="./images/quattro-stagioni.jpg"
+          alt="Pizza Quattro Stagioni vista desde arriba con cuatro secciones: alcachofas, jamón cocido, aceitunas y champiñones"
+          width="860"
+          height="420"
+        />
+
+        <h1 class="detalle__titulo">Quattro Stagioni</h1>
+        <p class="detalle__subtitulo">
+          Las cuatro estaciones en una pizza · Generosa y equilibrada
+        </p>
+
+        <section aria-labelledby="historia-qs-titulo">
+          <h2
+            id="historia-qs-titulo"
+            class="seccion__titulo"
+            style="font-size: 1.2rem; margin-bottom: 0.6rem"
+          >
+            Origen e historia
+          </h2>
+          <p class="detalle__texto">
+            La Quattro Stagioni es una de las pizzas más emblemáticas de la
+            tradición italiana. Su nombre alude a las cuatro estaciones del año,
+            y cada sección de la pizza representa una de ellas: primavera con
+            alcachofas, verano con aceitunas, otoño con champiñones y el
+            invierno con jamón cocido. La división visual en cuatro cuadrantes
+            es su sello de identidad.
+          </p>
+          <p class="detalle__texto">
+            Los orígenes se remontan a la segunda mitad del siglo XX en Roma y
+            Nápoles, cuando los pizzaiolos empezaron a ofrecer una alternativa
+            para los comensales que no se decidirían entre ingredientes. La
+            solución fue colocarlos todos en la misma base, separados
+            claramente.
+          </p>
+          <p class="detalle__texto">
+            En Bella Sicilia seguimos la receta tradicional con un pequeño
+            añadido: unas virutas de parmesano Reggiano DOP y un toque de
+            orégano siciliano seco al salir del horno. Detalles que dan
+            profundidad sin alterar la esencia del plato.
+          </p>
+        </section>
+
+        <section
+          aria-labelledby="ingredientes-qs-titulo"
+          class="detalle__ingredientes"
+        >
+          <h2 id="ingredientes-qs-titulo">
+            Ingredientes (pizza individual, Ø 32 cm)
+          </h2>
+          <ul>
+            <li>Masa madre de harina tipo 00 (fermentación 48 h)</li>
+            <li>80 g de tomates pelados San Marzano DOP</li>
+            <li>125 g de mozzarella fior di latte</li>
+            <li>Sección primavera: 3 corazones de alcachofa en aceite</li>
+            <li>Sección verano: 8 aceitunas negras Taggiasca y orégano seco</li>
+            <li>
+              Sección otoño: 60 g de champiñones Portobello frescos laminados
+            </li>
+            <li>Sección invierno: 50 g de jamón cocido en lonchas gruesas</li>
+            <li>Parmesano Reggiano DOP (tras el horneado)</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="galeria-qs-titulo">
+          <h2
+            id="galeria-qs-titulo"
+            class="seccion__titulo"
+            style="font-size: 1.2rem; margin-bottom: 0.8rem"
+          >
+            Ingredientes de cerca
+          </h2>
+          <figure class="detalle__galeria">
+            <img
+              src="./images/alcachofas.jpg"
+              alt="Corazones de alcachofa en aceite de oliva listos para poner en la pizza"
+              width="280"
+              height="180"
+            />
+            <img
+              src="./images/champinones.jpg"
+              alt="Champiñones Portobello frescos laminados sobre tabla de cocina"
+              width="280"
+              height="180"
+            />
+            <img
+              src="./images/aceitunas.jpg"
+              alt="Aceitunas negras Taggiasca en cuenco con aceite y orégano"
+              width="280"
+              height="180"
+            />
+          </figure>
+        </section>
+
+        <section aria-labelledby="video-qs-titulo">
+          <h2
+            id="video-qs-titulo"
+            class="seccion__titulo"
+            style="font-size: 1.2rem; margin-bottom: 0.8rem"
+          >
+            Cómo hacer una Quattro Stagioni en casa
+          </h2>
+          <div class="detalle__video-wrapper">
+            <iframe
+              src="https://www.youtube.com/embed/nHqqqa_yiaM?si=zsQ-Qo7s-fx3OzuP"
+              title="Vídeo con la receta paso a paso de la pizza Quattro Stagioni italiana"
+              allow="
+                accelerometer;
+                autoplay;
+                clipboard-write;
+                encrypted-media;
+                gyroscope;
+                picture-in-picture;
+              "
+              allowfullscreen
+            >
+            </iframe>
+          </div>
+        </section>
+
+        <a class="btn-volver" href="/categoria.html"
+          >← Volver a la carta de pizzas</a
+        >
+      </article>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <p>
+        &copy; 2026 Pizzería Bella Sicilia ·
+        <a href="/links.html">Fuentes y enlaces</a>
+      </p>
+    </footer>
+
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
